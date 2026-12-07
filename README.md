@@ -274,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1486-xor-operation-in-an-array](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1486-xor-operation-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1561-maximum-number-of-coins-you-can-get) |
+| [1903-largest-odd-number-in-string](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/ChiragGandhi2006/LeetCode/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3461-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/ChiragGandhi2006/LeetCode/tree/master/3461-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3492-maximum-containers-on-a-ship](https://github.com/ChiragGandhi2006/LeetCode/tree/master/3492-maximum-containers-on-a-ship) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1370-increasing-decreasing-string](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1370-increasing-decreasing-string) |
 | [1773-count-items-matching-a-rule](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1773-count-items-matching-a-rule) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1805-number-of-different-integers-in-a-string) |
+| [1903-largest-odd-number-in-string](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1980-find-unique-binary-string](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1980-find-unique-binary-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/ChiragGandhi2006/LeetCode/tree/master/2278-percentage-of-letter-in-string) |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/ChiragGandhi2006/LeetCode/tree/master/0409-longest-palindrome) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1561-maximum-number-of-coins-you-can-get) |
+| [1903-largest-odd-number-in-string](https://github.com/ChiragGandhi2006/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ChiragGandhi2006/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/ChiragGandhi2006/LeetCode/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ChiragGandhi2006/LeetCode/tree/master/3727-maximum-alternating-sum-of-squares) |
